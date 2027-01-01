@@ -3,13 +3,20 @@
 
 I'm an IT Technician and Computer Engineering Technology student at Seneca Polytechnic College, Toronto. Passionate about tech, problem-solving, and providing excellent technical support, I have hands-on experience in troubleshooting and network configuration. I love working on projects that sharpen my skills and help others solve complex IT challenges.
 
-### [IT Support Practice Labs](https://github.com/priyanshudua/priyanshudua/tree/main/it-labs)
+### IT support projects
 
-Three offline Python projects with sample data and [10 unit tests](https://github.com/priyanshudua/priyanshudua/tree/main/it-labs#run-the-demos).
+**[Help Desk Ticket Triage](https://github.com/priyanshudua/help-desk-ticket-triage)**  
+Follow a [simulated portal outage](https://github.com/priyanshudua/help-desk-ticket-triage/issues/1) from intake through escalation and recovery in GitHub Issues. Includes a service desk runbook and a Jira CSV export.
 
-- [Help desk triage](https://github.com/priyanshudua/priyanshudua/tree/main/it-labs#1-help-desk-ticket-triage) — Prioritize four tickets by impact and urgency and document an escalation.
-- [Network troubleshooting](https://github.com/priyanshudua/priyanshudua/tree/main/it-labs#2-network-troubleshooting) — Interpret five workstation scenarios involving DHCP, gateway reachability and DNS.
-- [Endpoint inventory](https://github.com/priyanshudua/priyanshudua/tree/main/it-labs#3-endpoint-inventory-automation) — Flag low disk space and overdue patch reviews from a CSV export.
+**[Network Troubleshooting Lab](https://github.com/priyanshudua/network-troubleshooting-lab)**  
+Compare five workstation scenarios to distinguish DHCP, gateway and DNS problems.
+
+**[Endpoint Inventory Automation](https://github.com/priyanshudua/endpoint-inventory-automation)**  
+Turn a device inventory into a maintenance queue using disk space and patch age.
+
+### Security labs
+
+[Active Directory auditing](https://github.com/priyanshudua/active-directory-security-lab) · [Windows authentication monitoring](https://github.com/priyanshudua/home-soc-lab) · [Entra ID access reviews](https://github.com/priyanshudua/entra-identity-security-lab)
 
 ### 🔧 What I'm Currently Doing
 - 💻 Studying for an Advanced Diploma in Computer Engineering Technology with a GPA of 3.3/4.0
